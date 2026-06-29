@@ -195,3 +195,4 @@ export const medications = [...new Set(logs.map(l => l.medication))];
 export const symptoms = [...new Set(logs.map(l => l.symptom))];
 // tweak
 // works
+// works
